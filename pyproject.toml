@@ -1,0 +1,16 @@
+[project]
+name = "capacinator"
+version = "0.1.0"
+description = "TUI application for testing and reforming electrolytic capacitors using OWON SPM6053 PSU"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=0.40.0",
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+capacinator = "capacinator.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
